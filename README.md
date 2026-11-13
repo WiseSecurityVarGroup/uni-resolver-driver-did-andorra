@@ -5,7 +5,7 @@ This is a [Universal Resolver](https://github.com/decentralized-identity/univers
 ## Specifications
 
 - [Decentralized Identifiers](https://www.w3.org/TR/did-core/)
-- [DID Method Specification](https://github.com/davidgbvargroup/did-andorra-method-spec/blob/main/spec.md)
+- [DID Method Specification](https://github.com/davidgarciavargroupiberia/did-andorra-method-spec/blob/main/spec.md)
 
 ## Example DIDs
 
